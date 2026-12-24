@@ -1,8 +1,8 @@
 # Hi, I’m Mari 👋
 
-I’m a staff software engineer at Netflix working on distributed systems and identity. I grew up in Cuba, found my way through Uruguay, and now live in California. 🇨🇺 → 🇺🇾 → 🇺🇸
+I’m a staff software engineer at Netflix working on distributed systems and identity. 
 
-Lately I’ve been thinking about how much of what makes software work lives in conversations between engineers. When an agent joins a team, how does it learn which code to imitate, what a successful API call sets in motion, or whose authority it’s acting on?
+Lately I’ve been thinking about how much of what makes software work lives in conversations between engineers. When an agent joins a team, how does it learn which code to imitate, what are the consequences of an API call, or whose authority it’s acting on?
 
 For example, if an API says a device was unlinked from an account, can someone still use an existing session on that device? I wrote about how teams could make the answer discoverable in [The Team Programming Interface](https://www.mlescaille.com/writing/team-programming-interface/).
 
@@ -15,9 +15,9 @@ For example, if an API says a device was unlinked from an account, can someone s
 
 ## Knowledge graphs
 
-- [Tanis](https://github.com/mlescaille/tanis) traces connections across regional data stores. I [wrote about what broke](https://www.mlescaille.com/writing/tanis/) when the Bloom filters used to route queries fell behind the writes.
-- [Ask Folio](https://github.com/mlescaille/ask-folio) turns a résumé into a graph you can query without calling a language model. [Try it on mine](https://www.mlescaille.com/ask/).
+- [Tanis](https://github.com/mlescaille/tanis) traces connections across regional data stores. I [wrote about what breaks ](https://www.mlescaille.com/writing/tanis/) when the Bloom filters used to route queries fell behind the writes.
+- [Ask Folio](https://github.com/mlescaille/ask-folio) turns a resume into a graph you can query without calling a language model. [Try it on mine](https://www.mlescaille.com/ask/).
 
-I also write [essays](https://www.mlescaille.com/writing/) and [poetry](https://www.mlescaille.com/poetry/). Sometimes I write poems in code.
+I also write [essays](https://www.mlescaille.com/writing/) and [poetry](https://www.mlescaille.com/poetry/). Sometimes I write poems in code - an art form that is rapidly changing with agents. 
 
 [Website](https://www.mlescaille.com/) · [X](https://x.com/mlescaille) · she/her
